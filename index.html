@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bài tập JavaScript</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <main class="container">
+      <h1>Bài tập JavaScript</h1>
+
+      <section class="card">
+        <h2>Bài 1: Chuyển tiếng Việt có dấu sang không dấu</h2>
+
+        <div class="form-group">
+          <label for="accentInput">Nhập văn bản</label>
+          <input
+            id="accentInput"
+            type="text"
+            placeholder="Ví dụ: Lập trình web nâng cao"
+          />
+        </div>
+
+        <button id="convertAccentBtn" class="btn">Chuyển đổi</button>
+
+        <div id="accentOutput" class="output">Kết quả sẽ hiển thị tại đây.</div>
+      </section>
+
+      <section class="card">
+        <h2>Bài 2: Quản lý danh sách người dùng</h2>
+
+        <div class="exercise-layout">
+          <aside class="exercise-sidebar">
+            <div class="sidebar-section">
+              <h3>Chức năng</h3>
+
+              <div class="button-grid">
+                <button class="btn" data-action="showAll">
+                  a. Hiển thị danh sách
+                </button>
+                <button class="btn" data-action="showOldest">
+                  b. Người tuổi lớn nhất
+                </button>
+                <button class="btn" data-action="showId4">
+                  c. Người có ID = 4
+                </button>
+                <button class="btn" data-action="showFrom3To7">
+                  d. Người thứ 3 đến thứ 7
+                </button>
+                <button class="btn" data-action="sortAge">
+                  e. Sắp xếp tuổi tăng dần
+                </button>
+                <button class="btn btn-dark" data-action="showFirstNames">
+                  h. Danh sách phần tên
+                </button>
+              </div>
+            </div>
+
+            <div class="sidebar-section">
+              <h3>f. Tìm kiếm theo tên</h3>
+
+              <div class="form-group">
+                <label for="searchInput">Nhập tên cần tìm</label>
+                <input
+                  id="searchInput"
+                  type="text"
+                  placeholder="Ví dụ: an, minh, kha..."
+                />
+              </div>
+            </div>
+
+            <div class="sidebar-section">
+              <h3>g. Thêm người dùng mới</h3>
+
+              <form id="addUserForm" class="form-grid">
+                <div class="form-group">
+                  <label for="nameInput">Họ và tên</label>
+                  <input
+                    id="nameInput"
+                    type="text"
+                    placeholder="Ít nhất 8 ký tự"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="ageInput">Tuổi</label>
+                  <input
+                    id="ageInput"
+                    type="number"
+                    placeholder="Số nguyên dương"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="cityInput">Địa chỉ / Thành phố</label>
+                  <input
+                    id="cityInput"
+                    type="text"
+                    placeholder="Ví dụ: TP.HCM"
+                  />
+                </div>
+
+                <button type="submit" class="btn btn-success">
+                  Thêm vào danh sách
+                </button>
+              </form>
+
+              <p id="formMessage" class="message"></p>
+            </div>
+          </aside>
+
+          <div class="exercise-content">
+            <div class="content-header">
+              <h3>Kết quả hiển thị</h3>
+              <p>Thông tin sẽ được cập nhật khi chọn chức năng bên trái.</p>
+            </div>
+
+            <div id="userOutput" class="output result-area">
+              Kết quả sẽ hiển thị tại đây.
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
